@@ -85,7 +85,7 @@ Implementation follows resolved product/architecture decisions; contradictory
 source evidence returns to the orchestrator. Independent review must not rely
 only on the implementation agent's summary.
 
-## Optional OmniLAB development aid
+## OmniLAB development routing
 
 Delegate suitable substantive development work to OmniLAB / LocalAgentBridge
 by default when available, including repository discovery,
@@ -127,8 +127,9 @@ containing this repository. If it is outside `source_root`, supply bounded inlin
 excerpts to tools that support them; this grants no repository filesystem access
 and needs no configuration change. Do not silently change personal configuration,
 download models or substitute for existing selected models. Report a concrete limitation and
-continue with Codex when integration, scope, models or usable output is missing.
-Availability as an optional aid does not depend on participation in every task.
+stop implementation when integration, scope, models or usable output is missing.
+Codex may continue analysis and review only. Direct implementation requires explicit user authorization for that task.
+For OmniLab-first Codex sessions, route all implementation and corrections through OmniLab.
 
 The baseline tools are `find_relevant_context`, `summarize_context`, `analyze_code`,
 `analyze_test_output`, `review_diff`, `triage_task` and `second_opinion`. Use only
